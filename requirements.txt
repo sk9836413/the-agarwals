@@ -1,0 +1,4 @@
+edge-tts
+imageio-ffmpeg
+pillow
+numpy

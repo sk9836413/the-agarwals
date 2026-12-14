@@ -1,0 +1,4 @@
+video/out/
+__pycache__/
+meta.json
+*.pyc

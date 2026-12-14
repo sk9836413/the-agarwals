@@ -1,0 +1,332 @@
+{
+ "slug": "00-launch-show",
+ "banner": "cast/banner.jpg",
+ "voices": {
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ],
+  "rajat": [
+   "hi-IN-MadhurNeural",
+   "+16%",
+   "+6Hz"
+  ],
+  "munim": [
+   "hi-IN-MadhurNeural",
+   "-10%",
+   "-16Hz"
+  ],
+  "bablu": [
+   "hi-IN-MadhurNeural",
+   "+20%",
+   "+22Hz"
+  ],
+  "pinky": [
+   "hi-IN-SwaraNeural",
+   "+16%",
+   "+10Hz"
+  ],
+  "chinki": [
+   "hi-IN-SwaraNeural",
+   "+14%",
+   "+18Hz"
+  ],
+  "golu": [
+   "hi-IN-SwaraNeural",
+   "+22%",
+   "+38Hz"
+  ],
+  "kamla": [
+   "hi-IN-SwaraNeural",
+   "+4%",
+   "-4Hz"
+  ],
+  "amma": [
+   "hi-IN-SwaraNeural",
+   "-8%",
+   "-12Hz"
+  ]
+ },
+ "cast": {
+  "bablu": {
+   "x": 294,
+   "name": "Bablu",
+   "role": "Dukaan ka helper | Filmy",
+   "img": "cast/bablu.jpg"
+  },
+  "pinky": {
+   "x": 560,
+   "name": "Pinky",
+   "role": "Badi bahu | Reel queen",
+   "img": "cast/pinky.jpg"
+  },
+  "rajat": {
+   "x": 787,
+   "name": "Rajat Agarwal",
+   "role": "Bada beta | MBA",
+   "img": "cast/rajat.jpg"
+  },
+  "amma": {
+   "x": 1014,
+   "name": "Amma ji",
+   "role": "Ghar ki asli boss",
+   "img": "cast/amma-ji.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth Banwarilal Agarwal",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  },
+  "kamla": {
+   "x": 1594,
+   "name": "Kamla Devi",
+   "role": "Seth-aani ji | Tijori ki chaabi",
+   "img": "cast/kamla-devi.jpg"
+  },
+  "chinki": {
+   "x": 1866,
+   "name": "Chinki",
+   "role": "Beti | CA ki taiyari",
+   "img": "cast/chinki.jpg"
+  },
+  "golu": {
+   "x": 2120,
+   "name": "Golu",
+   "role": "Chhota beta | Calculator se tez",
+   "img": "cast/golu.jpg"
+  },
+  "munim": {
+   "x": 2320,
+   "name": "Munim Ramprasad",
+   "role": "Bahi-khata wale",
+   "img": "cast/munim-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "राम राम सा! आज बहुत बड़ा दिन है। आज हमारे परिवार का चैनल लॉन्च हो रहा है!",
+   "en": "Ram Ram sa! Aaj bahut bada din hai. Aaj hamare parivaar ka channel launch ho raha hai!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "मैं हूँ सेठ बनवारीलाल अग्रवाल, और ये है मेरा परिवार...",
+   "en": "Main hoon Seth Banwarilal Agarwal, aur ye hai mera parivaar..."
+  },
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "",
+   "hi": "रुकिए पापा जी! पहले रील बनेगी! हाय गाइज़, पिंकी हियर!",
+   "en": "Rukiye Papa ji! Pehle reel banegi! Hi guys, Pinky here!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "rim",
+   "hi": "बहू, ये लॉन्च है, तुम्हारी शादी की वीडियो नहीं!",
+   "en": "Bahu, ye launch hai, tumhari shaadi ki video nahi!"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "पापा, लॉन्च से पहले स्ट्रैटेजी! मैं रजत, एमबीए। हमें ये चैनल स्केल करना है!",
+   "en": "Papa, launch se pehle strategy! Main Rajat, MBA. Humein ye channel scale karna hai!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "rim",
+   "hi": "पहले दुकान का शटर टाइम पे खोलना सीख ले, फिर स्केल करना!",
+   "en": "Pehle dukaan ka shutter time pe kholna seekh le, phir scale karna!"
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "पापा, ये कैमरा कितने का आया? बारह हज़ार चार सौ? जीएसटी जोड़ा? मैं गोलू, मेरा दिमाग कैलकुलेटर से तेज़ है!",
+   "en": "Papa, ye camera kitne ka aaya? 12,400? GST joda? Main Golu, mera dimaag calculator se tez hai!"
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "",
+   "hi": "सेठ जी... ये लॉन्च का खर्चा... बही-खाते में किस खाते में लिखूँ?",
+   "en": "Seth ji... ye launch ka kharcha... bahi-khaate mein kis khaate mein likhun?"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "rim",
+   "hi": "मनोरंजन खाते में, मुनीम जी!",
+   "en": "Manoranjan khaate mein, Munim ji!"
+  },
+  {
+   "who": "chinki",
+   "shot": "chinki",
+   "sfx": "",
+   "hi": "धीरे बोलो सब! मेरा सीए का पेपर है! वैसे चैनल की बैलेंस शीट मैं ही बनाऊँगी।",
+   "en": "Dheere bolo sab! Mera CA ka paper hai! Waise channel ki balance sheet main hi banaungi."
+  },
+  {
+   "who": "bablu",
+   "shot": "bablu",
+   "sfx": "",
+   "hi": "सेठ जी, ये बोरी कहाँ रखूँ? अरे! मैं भी वीडियो में हूँ? मम्मी, देखो, मैं हीरो!",
+   "en": "Seth ji, ye bori kahan rakhun? Arre! Main bhi video mein hoon? Mummy, dekho, main hero!"
+  },
+  {
+   "who": "kamla",
+   "shot": "kamla",
+   "sfx": "",
+   "hi": "बस! सब चुप! ये लॉन्च है, सब्ज़ी मंडी नहीं। मैं कमला देवी, और घर की तिजोरी की चाबी मेरे पास है!",
+   "en": "Bas! Sab chup! Ye launch hai, sabzi mandi nahi. Main Kamla Devi, aur ghar ki tijori ki chaabi mere paas hai!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "और इस घर की असली बॉस...",
+   "en": "Aur is ghar ki asli boss..."
+  },
+  {
+   "who": "amma",
+   "shot": "amma",
+   "sfx": "",
+   "hi": "अरे लड़ना बंद करो, लड्डू खाओ! सबका भला, तो अपना भला।",
+   "en": "Arre ladna band karo, laddoo khao! Sabka bhala, to apna bhala."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "roll",
+   "hi": "तो दोस्तों, ये है...",
+   "en": "To doston, ye hai..."
+  },
+  {
+   "who": "all",
+   "shot": "wide",
+   "sfx": "crash",
+   "hi": "द अग्रवाल्स!",
+   "en": "THE AGARWALS!"
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "और शादी-ब्याह में आएँगे हमारे रिश्तेदार भी!",
+   "en": "Aur shaadi-byaah mein aayenge hamare rishtedaar bhi!",
+   "montage": [
+    {
+     "img": "cast/meenu-didi.jpg",
+     "name": "Meenu Didi",
+     "tag": "Bengaluru wali beti"
+    },
+    {
+     "img": "cast/damad-ankit.jpg",
+     "name": "Damad ji",
+     "tag": "Sabse izzatdaar mehmaan"
+    },
+    {
+     "img": "cast/bua-ji.jpg",
+     "name": "Bua ji",
+     "tag": "Gift ki list taiyaar"
+    },
+    {
+     "img": "cast/chacha-ji.jpg",
+     "name": "Chacha ji",
+     "tag": "Share market expert"
+    },
+    {
+     "img": "cast/chachi-ji.jpg",
+     "name": "Chachi ji",
+     "tag": "Rasoi ki maalkin"
+    },
+    {
+     "img": "cast/mausa-ji.jpg",
+     "name": "Mausa ji",
+     "tag": "Kolkata se, rasgulle ke saath"
+    },
+    {
+     "img": "cast/mausi-ji.jpg",
+     "name": "Mausi ji",
+     "tag": "Rishte karwane wali"
+    },
+    {
+     "img": "cast/mama-ji.jpg",
+     "name": "Mama ji",
+     "tag": "Sabse bada gift"
+    },
+    {
+     "img": "cast/mami-ji.jpg",
+     "name": "Mami ji",
+     "tag": "Sone ka bhaav live"
+    },
+    {
+     "img": "cast/bunty.jpg",
+     "name": "Bunty",
+     "tag": "Gym aur bike"
+    },
+    {
+     "img": "cast/sweety.jpg",
+     "name": "Sweety",
+     "tag": "Abroad wali cousin"
+    },
+    {
+     "img": "cast/chintu.jpg",
+     "name": "Chintu",
+     "tag": "Chhota shaitan"
+    }
+   ]
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "अरे, एक मिनट... फूफा जी कहाँ हैं?",
+   "en": "Arre, ek minute... Fufa ji kahan hain?"
+  },
+  {
+   "who": "kamla",
+   "shot": "card:Fufa ji|Naraz hain... launch ka card der se mila!",
+   "sfx": "rim",
+   "hi": "नाराज़ हैं। उन्हें लॉन्च का कार्ड देर से मिला!",
+   "en": "Naraz hain. Unhe launch ka card der se mila!",
+   "img": "cast/fufa-ji.jpg"
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "रोज़ सुबह पैसे की सीख, और शाम को मस्ती। सब्सक्राइब करो, हिसाब पक्का रखो!",
+   "en": "Roz subah paise ki seekh, aur shaam ko masti. Subscribe karo, hisaab pakka rakho!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Roz subah aur shaam naya video",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Agarwal parivaar ka channel launch... aur sab beech mein bol pade 😂 | The Agarwals #Shorts",
+  "description": "Seth ji ko bas ek announcement karni thi... par Pinky ko reel banani thi, Rajat ko strategy, Golu ko GST, aur Munim ji ko kharche ka khaata! 😂\nMiliye poore Agarwal parivaar se: Seth Banwarilal, Kamla Devi, Amma ji, Rajat, Pinky, Golu, Chinki, Munim ji, Bablu... aur saare rishtedaar.\n(Fufa ji naraz hain. Launch ka card der se mila. 🙏)\n\nRoz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #AgarwalParivar #FamilyComedy #Marwari #HindiComedy #Shorts #JointFamily #FufaJi",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "fufa ji naraz",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "paise ki seekh"
+  ]
+ }
+}

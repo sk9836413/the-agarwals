@@ -1,0 +1,82 @@
+name: Daily Short
+
+on:
+  schedule:
+    - cron: "30 12 * * *"   # 18:00 IST, evening Short
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Spec name from video/specs (empty = next in queue.txt)"
+        required: false
+        default: ""
+      upload:
+        description: "Upload to YouTube (if the YouTube secrets exist)"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: short
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt
+          sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-color-emoji > /dev/null
+          mkdir -p fonts
+          curl -sSfL -o fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf
+          curl -sSfL -o fonts/Poppins-Black.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Black.ttf
+
+      - name: Build video
+        id: build
+        env:
+          FONT_B: ${{ github.workspace }}/fonts/Poppins-Bold.ttf
+          FONT_X: ${{ github.workspace }}/fonts/Poppins-Black.ttf
+          FONT_EMOJI: /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf
+        run: python scripts/next.py "${{ github.event.inputs.spec }}"
+
+      - name: Keep the video as an artifact
+        if: steps.build.outputs.mp4 != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.build.outputs.name }}
+          path: ${{ steps.build.outputs.mp4 }}
+          retention-days: 14
+
+      - name: Upload to YouTube
+        id: yt
+        if: steps.build.outputs.mp4 != '' && steps.build.outputs.has_meta == 'yes' && github.event.inputs.upload != 'false'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          if [ -z "$YT_REFRESH_TOKEN" ]; then
+            echo "YouTube secrets not set yet: video kept as artifact only."
+            exit 0
+          fi
+          python scripts/yt_upload.py "${{ steps.build.outputs.mp4 }}" meta.json
+
+      - name: Mark as posted
+        if: steps.yt.outputs.video_id != ''
+        run: |
+          echo "${{ steps.build.outputs.name }}" >> posted.txt
+          echo "$(date -u +%F) ${{ steps.build.outputs.name }} ${{ steps.yt.outputs.video_id }}" >> uploads.log
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add posted.txt uploads.log
+          git commit -m "Posted ${{ steps.build.outputs.name }}"
+          git pull --rebase -q && git push -q
