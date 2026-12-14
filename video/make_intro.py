@@ -36,7 +36,21 @@ def write_wav(p, a):
 
 
 async def tts(text, voice, rate, pitch, out):
-    await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(out)
+    """edge-tts with a voice cache in the repo (voice/), plus retries.
+    The cloud runner's IP is sometimes refused by the service, so lines made once are reused."""
+    import hashlib, shutil, time
+    key = hashlib.sha1(f"{voice}|{rate}|{pitch}|{text}".encode()).hexdigest()[:16]
+    cache = os.path.join(ROOT, "voice", key + ".mp3")
+    if os.path.exists(cache):
+        shutil.copy(cache, out); return
+    for attempt in range(5):
+        try:
+            await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch).save(out)
+            os.makedirs(os.path.dirname(cache), exist_ok=True); shutil.copy(out, cache); return
+        except Exception as e:
+            print("tts retry", attempt + 1, type(e).__name__, flush=True)
+            await asyncio.sleep(5 * (attempt + 1))
+    raise RuntimeError("edge-tts failed after retries")
 
 
 def dhol(n):
