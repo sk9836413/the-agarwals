@@ -3,7 +3,7 @@
 AI animated family comedy in Hinglish, about an Agarwal joint family from Rajasthan (a Marwari haveli plus the family shop).
 YouTube: **@TheAgarwalsShow**
 
-The videos are built in the cloud with free tools only, so they keep going when no PC is on.
+Shorts only for now (long episodes later). The videos are built in the cloud with free tools only, so they keep going when no PC is on.
 
 ## What is here
 
@@ -16,7 +16,7 @@ The videos are built in the cloud with free tools only, so they keep going when 
 | `video/make_launch.py` | Multi-character comedy "show" Short (the launch video) |
 | `video/specs/*.json` | One file per video: lines, voices, upload title and description |
 | `queue.txt` / `posted.txt` | What to post next, and what is already posted |
-| `.github/workflows/short.yml` | Daily evening Short (18:00 IST), or run by hand |
+| `.github/workflows/short.yml` | Two Shorts a day (08:00 and 18:00 IST), or run by hand |
 | `scripts/yt_upload.py` | YouTube upload, always marked as AI (altered/synthetic) content |
 | `scripts/get_refresh_token.py` | One-time YouTube sign-in that stores the secrets |
 

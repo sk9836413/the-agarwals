@@ -1,7 +1,8 @@
-name: Daily Short
+name: Daily Shorts
 
 on:
   schedule:
+    - cron: "30 2 * * *"    # 08:00 IST, morning Short
     - cron: "30 12 * * *"   # 18:00 IST, evening Short
   workflow_dispatch:
     inputs:
