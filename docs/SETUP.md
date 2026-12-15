@@ -15,8 +15,9 @@ Koi bhi key, token ya password chat me mat bhejna: seedha GitHub secret me daaln
    Jo **Client ID** aur **Client secret** dikhe, wo copy karke rakho (kisi ko bhejna nahi).
 5. Apne PC pe PowerShell me (repo folder me):
    ```powershell
-   python C:\E-Drive\SK\the-agarwals\scripts\get_refresh_token.py <CLIENT_ID> <CLIENT_SECRET>
+   python C:\E-Drive\SK\the-agarwals\scripts\get_refresh_token.py
    ```
+   Script Client ID aur Client secret maangegi (secret type karte waqt dikhega nahi).
    Browser khulega → channel **The Agarwals** chuno → "Unverified" pe **Advanced → Go to app** → **Allow**.
    Script teeno secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`) khud GitHub me daal degi.
 
