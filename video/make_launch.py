@@ -3,7 +3,11 @@
 Layout: blurred banner background, show title on top, a "camera" panel cropped
 from the family banner on whoever is talking, name tag + caption below.
 Voices: edge-tts (pitch/rate per character). SFX and dhol are synthesized.
-Usage: python video/make_launch.py video/specs/launch.json
+Usage: python video/make_launch.py video/specs/launch.json [--prep]
+Talking clips: a line spoken on its own close-up (shot == who) can be a moving, lip-synced clip made on the GPU
+(animate/): `--prep` writes each such line's trimmed voice (tmp/t<i>.wav) and talk_jobs.json, then stops. A build that
+finds video/out/<slug>/talk/l<i>.mp4 (or $TALK_DIR/l<i>.mp4) plays that clip full-screen under the captions;
+any line without a clip keeps the still panel.
 """
 import asyncio, json, os, sys
 import numpy as np
@@ -55,9 +59,11 @@ def rounded(im, r):
     out = Image.new("RGBA", im.size); out.paste(im, (0, 0), m); return out
 
 
-def main(path):
+def main(path, prep=False):
     spec = json.load(open(path, encoding="utf-8"))
     out_dir = os.path.join(ROOT, "video", "out", spec["slug"]); tmp = os.path.join(out_dir, "tmp"); os.makedirs(tmp, exist_ok=True)
+    talk_dir = os.environ.get("TALK_DIR") or os.path.join(out_dir, "talk")
+    talk_jobs = []
     banner = Image.open(os.path.join(ROOT, spec["banner"])).convert("RGB")
     bw, bh = banner.size
     # background: cover-crop, blur, darken
@@ -130,6 +136,35 @@ def main(path):
                 print("emoji skipped", e)
         return im
 
+    def tframe(line, first_seen):
+        """Overlay (transparent) for a full-screen talking clip: show title, name tag, caption, sticker."""
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        shade = Image.new("L", (1, H)); px = shade.load()
+        for yy in range(H):  # soft dark band at top and bottom so the text reads on any clip
+            px[0, yy] = int(150 * max(0, 1 - yy / 330) + 190 * max(0, (yy - 1250) / (H - 1250)))
+        im.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), shade.resize((W, H)))
+        t2 = title.resize((title.width * 3 // 4, title.height * 3 // 4), Image.LANCZOS)
+        im.alpha_composite(t2, ((W - t2.width) // 2, 40))
+        b2 = badge.resize((badge.width * 3 // 4, badge.height * 3 // 4), Image.LANCZOS)
+        im.alpha_composite(b2, ((W - b2.width) // 2, 40 + t2.height - 14))
+        c = spec["cast"][line["who"]]; y = 1330
+        tag = text_block([c["name"]], FONT_X, 54, (255, 214, 90, 255), stroke=4, box=(120, 20, 20, 240))
+        im.alpha_composite(tag, (0, y)); y += tag.height - 10
+        if first_seen:
+            r = text_block([c["role"]], FONT_B, 40, (255, 255, 255, 255), stroke=4); im.alpha_composite(r, (0, y)); y += r.height
+        cap = text_block([line["en"]], FONT_B, 60 if len(line["en"]) < 70 else 54, (255, 255, 255, 255), stroke=6, box=(0, 0, 0, 165))
+        im.alpha_composite(cap, (0, min(y + 10, H - cap.height - 40)))
+        if line.get("sfx") in ("rim", "crash"):
+            try:
+                ef = ImageFont.truetype(FONT_EMOJI, 109)
+                st = Image.new("RGBA", (400, 160), (0, 0, 0, 0))
+                ImageDraw.Draw(st).text((10, 10), "\U0001F602\U0001F602", font=ef, embedded_color=True)
+                st = st.rotate(-12, expand=True, resample=Image.BICUBIC)
+                im.alpha_composite(st, (W - st.width - 10, 260))
+            except Exception as e:
+                print("emoji skipped", e)
+        return im
+
     def mframe(m):
         im = bg.copy()
         im.paste(title, (0, 70), title); im.paste(badge, (0, 70 + title.height - 18), badge)
@@ -163,13 +198,24 @@ def main(path):
         dur = a.size / SR + GAP + (PUNCH if ln["sfx"] in ("rim", "crash") else 0)
         first = ln["who"] in spec["cast"] and ln["who"] not in seen and ln["shot"] == ln["who"]
         if first: seen.add(ln["who"])
-        clips.append({"start": t, "dur": dur, "frame": frame(ln, first), "line": ln})
+        clip = {"start": t, "dur": dur, "frame": frame(ln, first), "line": ln}
+        if ln["who"] in spec["cast"] and ln["shot"] == ln["who"] and spec["cast"][ln["who"]].get("img"):
+            tw = os.path.join(tmp, f"t{i}.wav"); write_wav(tw, a)
+            talk_jobs.append({"i": i, "who": ln["who"], "img": spec["cast"][ln["who"]]["img"], "wav": os.path.relpath(tw, ROOT).replace(os.sep, "/"),
+                              "seconds": round(a.size / SR, 2), "sfx": ln["sfx"]})
+            tv = os.path.join(talk_dir, f"l{i}.mp4")
+            if os.path.exists(tv):
+                clip.update(talk=tv, frame=tframe(ln, first))
+        clips.append(clip)
         voice_track.append((t + 0.0, a, ln["sfx"]))
         t += dur
         for m in ln.get("montage", []):
             clips.append({"start": t, "dur": MONT, "frame": mframe(m), "line": {"shot": m["img"], "en": m["name"], "sfx": ""}})
             voice_track.append((t, np.zeros(1), "pop"))
             t += MONT
+    if prep:
+        json.dump({"slug": spec["slug"], "jobs": talk_jobs}, open(os.path.join(out_dir, "talk_jobs.json"), "w", encoding="utf-8"), indent=1)
+        print("prep:", len(talk_jobs), "talking lines ->", os.path.join(out_dir, "talk_jobs.json")); return
     end_start = t; total = t + 2.8
     n = int(total * SR); voice = np.zeros(n + SR * 2); fx = np.zeros(n + SR * 2)
     for k, (st, a, kind) in enumerate(voice_track):
@@ -204,8 +250,14 @@ def main(path):
     # video: each clip a still with a gentle push-in, concatenated
     lst = os.path.join(tmp, "clips.txt"); entries = []
     for k, c in enumerate(clips):
-        p = os.path.join(tmp, f"f{k:02d}.png"); c["frame"].convert("RGB").save(p)
+        p = os.path.join(tmp, f"f{k:02d}.png"); (c["frame"] if c.get("talk") else c["frame"].convert("RGB")).save(p)
         mp4 = os.path.join(tmp, f"c{k:02d}.mp4"); nf = max(int(round(c["dur"] * FPS)), 1)
+        if c.get("talk"):  # moving clip, cover-cropped to 9:16, last frame held for the pause; overlay on top
+            ff("-i", c["talk"], "-loop", "1", "-i", p, "-filter_complex",
+               f"[0:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},"
+               f"tpad=stop_mode=clone:stop_duration=10[v];[v][1:v]overlay=0:0,format=yuv420p",
+               "-frames:v", str(nf), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", mp4)
+            entries.append(f"file '{mp4.replace(os.sep, '/')}'"); continue
         ff("-loop", "1", "-framerate", str(FPS), "-i", p, "-vf",
            f"scale=2160:3840,zoompan=z='1+0.035*on/{nf}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={nf}:s={W}x{H}:fps={FPS},format=yuv420p",
            "-frames:v", str(nf), "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", mp4)
@@ -220,4 +272,4 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1])
+    main(sys.argv[1], prep="--prep" in sys.argv[2:])
