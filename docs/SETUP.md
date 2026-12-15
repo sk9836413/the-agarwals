@@ -5,21 +5,19 @@ Koi bhi key, token ya password chat me mat bhejna: seedha GitHub secret me daaln
 
 ## 1. YouTube upload (sabse pehle yahi)
 
-1. https://console.cloud.google.com kholo → upar project menu → **New Project** → naam `the-agarwals` → Create.
-2. Search bar me **YouTube Data API v3** → Enable.
-3. Left menu: **APIs & Services → OAuth consent screen** (ya "Google Auth Platform"):
-   - User type: **External** → app name `The Agarwals Uploader`, apna email → Save.
-   - **Audience / Test users** me apna channel wala email add karo.
-   - Phir **Publish app** dabao (warna token 7 din me expire ho jaata hai). "Unverified app" ki warning aaye to theek hai.
-4. **Credentials → Create credentials → OAuth client ID** → type **Desktop app** → Create.
-   Jo **Client ID** aur **Client secret** dikhe, wo copy karke rakho (kisi ko bhejna nahi).
-5. Apne PC pe PowerShell me (repo folder me):
+Purana Google Cloud project (jisme YouTube Data API pehle se on hai) chal jaata hai.
+
+1. https://console.cloud.google.com/apis/credentials kholo, upar wahi project chuno.
+2. **Create credentials → OAuth client ID** → type **Desktop app** → naam `The Agarwals` → Create.
+3. Popup me **Download JSON** dabao (file Downloads me `client_secret_....json` naam se aayegi).
+4. PowerShell me:
    ```powershell
    python C:\E-Drive\SK\the-agarwals\scripts\get_refresh_token.py
    ```
-   Script Client ID aur Client secret maangegi (secret type karte waqt dikhega nahi).
-   Browser khulega → channel **The Agarwals** chuno → "Unverified" pe **Advanced → Go to app** → **Allow**.
-   Script teeno secrets (`YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`) khud GitHub me daal degi.
+   Script Downloads wali file khud utha legi. Browser me link khulega → **The Agarwals** channel chuno →
+   "Unverified" aaye to **Advanced → Go to app** → **Allow**.
+   Script check karegi ki channel sahi hai, phir teeno secrets GitHub me daal degi, aur JSON file
+   Downloads se hata ke `%USERPROFILE%\.theagarwals\` me rakh degi.
 
 Bas. Iske baad roz 08:00 aur 18:00 IST pe Shorts apne aap upload honge.
 
