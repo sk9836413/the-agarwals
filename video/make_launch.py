@@ -65,7 +65,7 @@ def main(path):
     l = (bg.width - W) // 2; bg = bg.crop((l, 0, l + W, H)).filter(ImageFilter.GaussianBlur(28))
     bg = ImageEnhance.Brightness(bg).enhance(0.42).convert("RGBA")
     title = text_block(["THE AGARWALS"], FONT_X, 92, (255, 205, 70, 255), stroke=8)
-    badge = text_block(["LAUNCH SHOW"], FONT_B, 40, (255, 255, 255, 255), stroke=3, box=(190, 20, 20, 255))
+    badge = text_block([spec.get("badge", "LAUNCH SHOW")], FONT_B, 40, (255, 255, 255, 255), stroke=3, box=(190, 20, 20, 255))
     gold = (226, 172, 60, 255)
 
     def portrait(c):

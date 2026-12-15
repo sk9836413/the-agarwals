@@ -1,0 +1,127 @@
+{
+ "slug": "06-chacha-share-tip",
+ "banner": "cast/banner.jpg",
+ "badge": "CHACHA JI KI TIP",
+ "voices": {
+  "chacha": [
+   "hi-IN-MadhurNeural",
+   "+12%",
+   "-2Hz"
+  ],
+  "munim": [
+   "hi-IN-MadhurNeural",
+   "-10%",
+   "-16Hz"
+  ],
+  "rajat": [
+   "hi-IN-MadhurNeural",
+   "+16%",
+   "+6Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "chacha": {
+   "x": 1280,
+   "name": "Chacha ji",
+   "role": "Share market 'expert'",
+   "img": "cast/chacha-ji.jpg"
+  },
+  "munim": {
+   "x": 1280,
+   "name": "Munim ji",
+   "role": "35 saal se bahi-khata",
+   "img": "cast/munim-ji.jpg"
+  },
+  "rajat": {
+   "x": 1280,
+   "name": "Rajat",
+   "role": "Bada beta | MBA",
+   "img": "cast/rajat.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "chacha",
+   "shot": "chacha",
+   "sfx": "",
+   "hi": "भाई साहब! इस बार पक्का मल्टीबैगर है! एक महीने में पैसा डबल!",
+   "en": "Bhai sahab! Is baar pakka multibagger hai! Ek mahine mein paisa double!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "कौन सी कंपनी है? क्या बनाती है?",
+   "en": "Kaunsi company hai? Kya banati hai?"
+  },
+  {
+   "who": "chacha",
+   "shot": "chacha",
+   "sfx": "",
+   "hi": "वो तो पता नहीं... पर व्हाट्सऐप ग्रुप में सब ले रहे हैं!",
+   "en": "Wo to pata nahi... par WhatsApp group mein sab le rahe hain!"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "चाचा जी, उस ग्रुप का एडमिन कौन है?",
+   "en": "Chacha ji, us group ka admin kaun hai?"
+  },
+  {
+   "who": "chacha",
+   "shot": "chacha",
+   "sfx": "rim",
+   "hi": "पता नहीं, पर उसकी डीपी में लैम्बोर्गिनी है!",
+   "en": "Pata nahi, par uski DP mein Lamborghini hai!"
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "rim",
+   "hi": "सेठ जी, पिछली बार चाचा जी की टिप को बही-खाते में लिखा था... शिक्षा खर्च।",
+   "en": "Seth ji, pichhli baar Chacha ji ki tip ko khaate mein likha tha... SHIKSHA KHARCH."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "सीख: जो कंपनी समझ ना आए, उसमें पैसा मत डालो। और 'पैसा डबल' सुनो, तो फोन रख दो!",
+   "en": "SEEKH: Jo company samajh na aaye, usme paisa mat daalo. 'Paisa double' suno, to phone rakh do!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Chacha ji ki share tip: 'ek mahine mein paisa double' 😂 | The Agarwals #Shorts",
+  "description": "Chacha ji ke WhatsApp group ka admin kaun hai? Kisi ko nahi pata. Par uski DP mein Lamborghini hai! 😂\nSeekh: jo company samajh na aaye, usme paisa mat daalo. 'Paisa double' suno, to phone rakh do.\n(Ye comedy hai, investment advice nahi.)\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "chacha ji",
+   "share market comedy",
+   "stock tips scam",
+   "paise ki seekh",
+   "whatsapp tips"
+  ]
+ }
+}

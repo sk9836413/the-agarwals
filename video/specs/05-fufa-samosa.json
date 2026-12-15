@@ -1,0 +1,170 @@
+{
+ "slug": "05-fufa-samosa",
+ "banner": "cast/banner.jpg",
+ "badge": "FUFA JI KA SAMOSA",
+ "voices": {
+  "amma": [
+   "hi-IN-SwaraNeural",
+   "-8%",
+   "-12Hz"
+  ],
+  "damad": [
+   "hi-IN-MadhurNeural",
+   "+6%",
+   "+2Hz"
+  ],
+  "fufa": [
+   "hi-IN-MadhurNeural",
+   "-4%",
+   "-14Hz"
+  ],
+  "kamla": [
+   "hi-IN-SwaraNeural",
+   "+4%",
+   "-4Hz"
+  ],
+  "pinky": [
+   "hi-IN-SwaraNeural",
+   "+16%",
+   "+10Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "amma": {
+   "x": 1280,
+   "name": "Amma ji",
+   "role": "Ghar ki asli boss",
+   "img": "cast/amma-ji.jpg"
+  },
+  "damad": {
+   "x": 1280,
+   "name": "Damad ji",
+   "role": "Sabse VIP mehmaan",
+   "img": "cast/damad-ankit.jpg"
+  },
+  "fufa": {
+   "x": 1280,
+   "name": "Fufa ji",
+   "role": "Hamesha naraz",
+   "img": "cast/fufa-ji.jpg"
+  },
+  "kamla": {
+   "x": 1280,
+   "name": "Kamla Devi",
+   "role": "Ghar ki finance minister",
+   "img": "cast/kamla-devi.jpg"
+  },
+  "pinky": {
+   "x": 1280,
+   "name": "Pinky",
+   "role": "Badi bahu | Reel queen",
+   "img": "cast/pinky.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "kamla",
+   "shot": "kamla",
+   "sfx": "",
+   "hi": "फूफा जी आ गए! सब तैयार हो जाओ!",
+   "en": "Fufa ji aa gaye! Sab taiyaar ho jao!"
+  },
+  {
+   "who": "fufa",
+   "shot": "fufa",
+   "sfx": "",
+   "hi": "राम राम। हम तो बस ऐसे ही आ गए...",
+   "en": "Ram Ram. Hum to bas aise hi aa gaye..."
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "अरे फूफा जी, बैठिए! बहू, फूफा जी के लिए समोसा लाओ!",
+   "en": "Arre Fufa ji, baithiye! Bahu, Fufa ji ke liye samosa lao!"
+  },
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "",
+   "hi": "जी पापा जी! पर आखिरी समोसा तो जमाई जी ने खा लिया।",
+   "en": "Ji Papa ji! Par aakhri samosa to Damad ji ne kha liya."
+  },
+  {
+   "who": "fufa",
+   "shot": "fufa",
+   "sfx": "",
+   "hi": "देखा! जमाई जी को समोसा, और फूफा को सिर्फ नमस्ते!",
+   "en": "Dekha! Damad ji ko samosa, aur Fufa ko sirf namaste!"
+  },
+  {
+   "who": "damad",
+   "shot": "damad",
+   "sfx": "",
+   "hi": "फूफा जी, आधा आपके लिए बचा रखा है!",
+   "en": "Fufa ji, aadha aapke liye bacha rakha hai!"
+  },
+  {
+   "who": "fufa",
+   "shot": "fufa",
+   "sfx": "rim",
+   "hi": "आधा? मैं फूफा हूँ, आधा फूफा नहीं!",
+   "en": "AADHA? Main Fufa hoon, aadha Fufa nahi!"
+  },
+  {
+   "who": "amma",
+   "shot": "amma",
+   "sfx": "",
+   "hi": "अरे लड्डू खाओ फूफा जी। पूरा लड्डू!",
+   "en": "Arre laddoo khao Fufa ji. Poora laddoo!"
+  },
+  {
+   "who": "fufa",
+   "shot": "fufa",
+   "sfx": "rim",
+   "hi": "...ठीक है। पर दो।",
+   "en": "...Theek hai. Par DO."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "फूफा जी नाराज़ हों, तो लड्डू तैयार रखो!",
+   "en": "Fufa ji naraz hon, to laddoo taiyaar rakho!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Aakhri samosa Damad ji kha gaye... Fufa ji naraz 😂 | The Agarwals #Shorts",
+  "description": "Har parivaar mein ek Fufa ji hote hain. Hamare wale ko samosa aadha mila! 😂\nTag karo apne Fufa ji ko.\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "fufa ji",
+   "fufa ji naraz",
+   "damad ji",
+   "samosa",
+   "shaadi comedy"
+  ]
+ }
+}

@@ -1,0 +1,127 @@
+{
+ "slug": "08-munim-upi",
+ "banner": "cast/banner.jpg",
+ "badge": "MUNIM JI KA UPI",
+ "voices": {
+  "golu": [
+   "hi-IN-SwaraNeural",
+   "+22%",
+   "+38Hz"
+  ],
+  "munim": [
+   "hi-IN-MadhurNeural",
+   "-10%",
+   "-16Hz"
+  ],
+  "rajat": [
+   "hi-IN-MadhurNeural",
+   "+16%",
+   "+6Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "golu": {
+   "x": 1280,
+   "name": "Golu",
+   "role": "Chhota beta | Calculator se tez",
+   "img": "cast/golu.jpg"
+  },
+  "munim": {
+   "x": 1280,
+   "name": "Munim ji",
+   "role": "35 saal se bahi-khata",
+   "img": "cast/munim-ji.jpg"
+  },
+  "rajat": {
+   "x": 1280,
+   "name": "Rajat",
+   "role": "Bada beta | MBA",
+   "img": "cast/rajat.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "",
+   "hi": "सेठ जी, यूपीआई से पाँच सौ भेजे थे... गलत आदमी को चले गए।",
+   "en": "Seth ji, UPI se 500 bheje the... galat aadmi ko chale gaye."
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "मुनीम जी! नाम नहीं देखा?",
+   "en": "Munim ji! Naam nahi dekha?"
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "",
+   "hi": "देखा था सेठ जी। लिखा था रमेश। अपने सप्लायर भी तो रमेश हैं।",
+   "en": "Dekha tha Seth ji. Likha tha Ramesh. Apne supplier bhi to Ramesh hain."
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "rim",
+   "hi": "मुनीम जी, इस देश में लाखों रमेश हैं!",
+   "en": "Munim ji, is desh mein laakhon Ramesh hain!"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "मुनीम जी, पहले एक रुपया भेजकर चेक करो, फिर पूरी रकम।",
+   "en": "Munim ji, pehle 1 rupaya bhej ke check karo, phir poori rakam."
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "rim",
+   "hi": "एक रुपया भी भेज दिया... वो भी उसी रमेश को गया।",
+   "en": "1 rupaya bhi bhej diya... wo bhi usi Ramesh ko gaya."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "सीख: पैसे भेजने से पहले नाम और नंबर दोनों मिलाओ। कोई 'गलती से भेज दिया' बोले, तो पहले अपना बैंक ऐप देखो!",
+   "en": "SEEKH: Bhejne se pehle naam aur number dono milao. Koi 'galti se bhej diya' bole, to pehle apna bank app dekho!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Munim ji ne UPI se paise galat Ramesh ko bhej diye 😂 | The Agarwals #Shorts",
+  "description": "35 saal bahi-khata, par UPI ne Munim ji ko hila diya! 😂\nSeekh: paise bhejne se pehle naam aur number dono milao. Koi 'galti se bhej diya, wapas karo' bole, to pehle apne bank app mein check karo.\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "munim ji",
+   "upi comedy",
+   "upi fraud awareness",
+   "paise ki seekh",
+   "wrong upi transfer"
+  ]
+ }
+}

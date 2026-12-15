@@ -1,0 +1,152 @@
+{
+ "slug": "09-mausi-rishta",
+ "banner": "cast/banner.jpg",
+ "badge": "MAUSI JI KA RISHTA",
+ "voices": {
+  "chinki": [
+   "hi-IN-SwaraNeural",
+   "+14%",
+   "+18Hz"
+  ],
+  "kamla": [
+   "hi-IN-SwaraNeural",
+   "+4%",
+   "-4Hz"
+  ],
+  "mausi": [
+   "hi-IN-SwaraNeural",
+   "+10%",
+   "+2Hz"
+  ],
+  "munim": [
+   "hi-IN-MadhurNeural",
+   "-10%",
+   "-16Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "chinki": {
+   "x": 1280,
+   "name": "Chinki",
+   "role": "Beti | CA ki taiyari",
+   "img": "cast/chinki.jpg"
+  },
+  "kamla": {
+   "x": 1280,
+   "name": "Kamla Devi",
+   "role": "Ghar ki finance minister",
+   "img": "cast/kamla-devi.jpg"
+  },
+  "mausi": {
+   "x": 1280,
+   "name": "Mausi ji",
+   "role": "Rishte wali mausi",
+   "img": "cast/mausi-ji.jpg"
+  },
+  "munim": {
+   "x": 1280,
+   "name": "Munim ji",
+   "role": "35 saal se bahi-khata",
+   "img": "cast/munim-ji.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "mausi",
+   "shot": "mausi",
+   "sfx": "",
+   "hi": "चिंकी के लिए रिश्ता लाई हूँ! लड़का इंजीनियर, अपना घर, अपनी गाड़ी!",
+   "en": "Chinki ke liye rishta laayi hoon! Ladka engineer, apna ghar, apni gaadi!"
+  },
+  {
+   "who": "chinki",
+   "shot": "chinki",
+   "sfx": "",
+   "hi": "मौसी, गाड़ी लोन पे है या कैश में?",
+   "en": "Mausi, gaadi loan pe hai ya cash mein?"
+  },
+  {
+   "who": "mausi",
+   "shot": "mausi",
+   "sfx": "",
+   "hi": "ऐं? ...लोन पे।",
+   "en": "Ain? ...Loan pe."
+  },
+  {
+   "who": "chinki",
+   "shot": "chinki",
+   "sfx": "",
+   "hi": "और घर की ईएमआई कितनी है? पिछले तीन साल का इनकम टैक्स रिटर्न लेकर आना!",
+   "en": "Aur ghar ki EMI kitni hai? Pichhle 3 saal ka ITR lekar aana!"
+  },
+  {
+   "who": "mausi",
+   "shot": "mausi",
+   "sfx": "rim",
+   "hi": "ये रिश्ता है या ऑडिट?",
+   "en": "Ye rishta hai ya AUDIT?"
+  },
+  {
+   "who": "kamla",
+   "shot": "kamla",
+   "sfx": "",
+   "hi": "सीए बनने वाली है, बैलेंस शीट तो देखेगी ही!",
+   "en": "CA banne wali hai, balance sheet to dekhegi hi!"
+  },
+  {
+   "who": "chinki",
+   "shot": "chinki",
+   "sfx": "",
+   "hi": "और वेरिफ़िकेशन के लिए मुनीम जी आएँगे।",
+   "en": "Aur verification ke liye Munim ji aayenge."
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "rim",
+   "hi": "पेन तैयार है, बिटिया।",
+   "en": "Pen taiyaar hai, bitiya."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "बेटी समझदार हो, तो रिश्ता भी पक्का और हिसाब भी!",
+   "en": "Beti samajhdaar ho, to rishta bhi pakka aur hisaab bhi!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Mausi ji rishta laayi, CA beti ne audit kar diya 😂 | The Agarwals #Shorts",
+  "description": "Ladka engineer, apna ghar, apni gaadi... par Chinki ko chahiye balance sheet! 😂\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "mausi ji",
+   "rishta comedy",
+   "chinki",
+   "ca student",
+   "shaadi comedy"
+  ]
+ }
+}

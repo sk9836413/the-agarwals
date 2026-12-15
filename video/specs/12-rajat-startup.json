@@ -1,0 +1,141 @@
+{
+ "slug": "12-rajat-startup",
+ "banner": "cast/banner.jpg",
+ "badge": "RAJAT KA STARTUP",
+ "voices": {
+  "amma": [
+   "hi-IN-SwaraNeural",
+   "-8%",
+   "-12Hz"
+  ],
+  "golu": [
+   "hi-IN-SwaraNeural",
+   "+22%",
+   "+38Hz"
+  ],
+  "rajat": [
+   "hi-IN-MadhurNeural",
+   "+16%",
+   "+6Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "amma": {
+   "x": 1280,
+   "name": "Amma ji",
+   "role": "Ghar ki asli boss",
+   "img": "cast/amma-ji.jpg"
+  },
+  "golu": {
+   "x": 1280,
+   "name": "Golu",
+   "role": "Chhota beta | Calculator se tez",
+   "img": "cast/golu.jpg"
+  },
+  "rajat": {
+   "x": 1280,
+   "name": "Rajat",
+   "role": "Bada beta | MBA",
+   "img": "cast/rajat.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "पापा, नया स्टार्टअप! ऐप से दस मिनट में कचौड़ी डिलीवरी! ये स्केलेबल है!",
+   "en": "Papa, naya startup! App se 10 minute mein kachori delivery! Ye scalable hai!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "बढ़िया। एक कचौड़ी पे कितना कमाओगे?",
+   "en": "Badhiya. Ek kachori pe kitna kamaoge?"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "पापा, शुरू में थोड़ा घाटा, फिर स्केल!",
+   "en": "Papa, shuru mein thoda ghaata, phir scale!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "घाटा कितना?",
+   "en": "Ghaata kitna?"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "हर कचौड़ी पे बीस रुपये।",
+   "en": "Har kachori pe 20 rupaye."
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "rim",
+   "hi": "भैया, तो जितनी ज़्यादा बेचोगे, उतना ज़्यादा घाटा!",
+   "en": "Bhaiya, to jitni zyada bechoge, utna zyada ghaata!"
+  },
+  {
+   "who": "rajat",
+   "shot": "rajat",
+   "sfx": "",
+   "hi": "इसे बर्न रेट कहते हैं, गोलू!",
+   "en": "Ise BURN RATE kehte hain, Golu!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "rim",
+   "hi": "हमारे यहाँ इसे कहते हैं... दुकान बंद।",
+   "en": "Hamare yahan ise kehte hain... dukaan band."
+  },
+  {
+   "who": "amma",
+   "shot": "wide",
+   "sfx": "rim",
+   "hi": "बेटा, कचौड़ी घर पे बना। मैं खाऊँगी, प्रॉफ़िट मेरा।",
+   "en": "Beta, kachori ghar pe bana. Main khaungi, profit mera."
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "10 minute mein kachori delivery... har kachori pe ₹20 ghaata 😂 | The Agarwals #Shorts",
+  "description": "Rajat ka naya startup idea. Seth ji ne sirf ek sawaal poocha: 'kamaoge kitna?' 😂\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "rajat",
+   "startup comedy",
+   "mba comedy",
+   "kachori",
+   "burn rate"
+  ]
+ }
+}

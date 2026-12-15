@@ -1,0 +1,130 @@
+{
+ "slug": "04-golu-byaaj",
+ "banner": "cast/banner.jpg",
+ "badge": "GOLU KA BYAAJ",
+ "voices": {
+  "golu": [
+   "hi-IN-SwaraNeural",
+   "+22%",
+   "+38Hz"
+  ],
+  "munim": [
+   "hi-IN-MadhurNeural",
+   "-10%",
+   "-16Hz"
+  ],
+  "seth": [
+   "hi-IN-MadhurNeural",
+   "+0%",
+   "-8Hz"
+  ]
+ },
+ "cast": {
+  "golu": {
+   "x": 1280,
+   "name": "Golu",
+   "role": "Chhota beta | Calculator se tez",
+   "img": "cast/golu.jpg"
+  },
+  "munim": {
+   "x": 1280,
+   "name": "Munim ji",
+   "role": "35 saal se bahi-khata",
+   "img": "cast/munim-ji.jpg"
+  },
+  "seth": {
+   "x": 1280,
+   "name": "Seth ji",
+   "role": "Ghar ke mukhiya",
+   "img": "cast/seth-ji.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "पापा, मेरी पॉकेट मनी बढ़ाओ! सौ रुपये बहुत कम हैं।",
+   "en": "Papa, meri pocket money badhao! Sau rupaye bahut kam hain."
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "बेटा, सौ रुपये खर्च मत कर। बैंक में रख, ब्याज मिलेगा।",
+   "en": "Beta, sau rupaye kharch mat kar. Bank mein rakh, byaaj milega."
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "एक मिनट, हिसाब लगाता हूँ... कितना ब्याज?",
+   "en": "Ek minute, hisaab lagata hoon... kitna byaaj?"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "",
+   "hi": "सात परसेंट साल का। दस साल में लगभग दोगुना!",
+   "en": "7% saal ka. Das saal mein lagbhag doguna!"
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "दस साल? तब तक तो मैं कॉलेज में होऊँगा!",
+   "en": "Das saal? Tab tak to main college mein hounga!"
+  },
+  {
+   "who": "seth",
+   "shot": "seth",
+   "sfx": "rim",
+   "hi": "हाँ, और तब तू मुझसे पैसे नहीं माँगेगा।",
+   "en": "Haan, aur tab tu mujhse paise nahi maangega."
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "ठीक है पापा। तो दस साल की पॉकेट मनी अभी दे दो, मैं बैंक में रख दूँगा!",
+   "en": "Theek hai Papa. To das saal ki pocket money abhi de do, main bank mein rakh dunga!"
+  },
+  {
+   "who": "munim",
+   "shot": "munim",
+   "sfx": "rim",
+   "hi": "सेठ जी... लड़का आपसे आगे निकल गया।",
+   "en": "Seth ji... ladka aapse aage nikal gaya."
+  },
+  {
+   "who": "seth",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "सीख: पैसा जल्दी बचाना शुरू करो। ब्याज पर भी ब्याज मिलता है!",
+   "en": "SEEKH: Paisa jaldi bachana shuru karo. Byaaj pe bhi byaaj milta hai!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Golu ne Papa se 10 saal ki pocket money maang li 😂 | The Agarwals #Shorts",
+  "description": "Seth ji ne Golu ko byaaj ka funda samjhaya... aur Golu ne usi funda se Papa ko ghuma diya! 😂\nSeekh: paisa jaldi bachana shuru karo, byaaj pe byaaj milta hai (compounding).\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "golu",
+   "pocket money",
+   "compound interest hindi",
+   "paise ki seekh",
+   "byaaj"
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "07-pinky-reel",
+ "banner": "cast/banner.jpg",
+ "badge": "PINKY KI REEL",
+ "voices": {
+  "amma": [
+   "hi-IN-SwaraNeural",
+   "-8%",
+   "-12Hz"
+  ],
+  "golu": [
+   "hi-IN-SwaraNeural",
+   "+22%",
+   "+38Hz"
+  ],
+  "pinky": [
+   "hi-IN-SwaraNeural",
+   "+16%",
+   "+10Hz"
+  ]
+ },
+ "cast": {
+  "amma": {
+   "x": 1280,
+   "name": "Amma ji",
+   "role": "Ghar ki asli boss",
+   "img": "cast/amma-ji.jpg"
+  },
+  "golu": {
+   "x": 1280,
+   "name": "Golu",
+   "role": "Chhota beta | Calculator se tez",
+   "img": "cast/golu.jpg"
+  },
+  "pinky": {
+   "x": 1280,
+   "name": "Pinky",
+   "role": "Badi bahu | Reel queen",
+   "img": "cast/pinky.jpg"
+  }
+ },
+ "lines": [
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "",
+   "hi": "हाय गाइज़! आज मैं बनाऊँगी परफ़ेक्ट दाल-बाटी की रील!",
+   "en": "Hi guys! Aaj main banaungi PERFECT dal-baati ki reel!"
+  },
+  {
+   "who": "amma",
+   "shot": "amma",
+   "sfx": "",
+   "hi": "बहू, बाटी में घी कम है।",
+   "en": "Bahu, baati mein ghee kam hai."
+  },
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "",
+   "hi": "अम्मा जी, कैमरा चल रहा है! प्लीज़ फ़्रेम से बाहर!",
+   "en": "Amma ji, camera chal raha hai! Please frame se bahar!"
+  },
+  {
+   "who": "amma",
+   "shot": "amma",
+   "sfx": "",
+   "hi": "मैं तो बस घी डालने आई थी, बेटा।",
+   "en": "Main to bas ghee daalne aayi thi, beta."
+  },
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "",
+   "hi": "गाइज़... मेरी रील पे सिर्फ तीन सौ व्यूज़...",
+   "en": "Guys... meri reel pe sirf 300 views..."
+  },
+  {
+   "who": "golu",
+   "shot": "golu",
+   "sfx": "",
+   "hi": "भाभी! अम्मा जी वाला हिस्सा किसी ने अलग से डाल दिया। दस लाख व्यूज़!",
+   "en": "Bhabhi! Amma ji wala hissa kisi ne alag se daal diya. 10 LAAKH views!"
+  },
+  {
+   "who": "pinky",
+   "shot": "pinky",
+   "sfx": "rim",
+   "hi": "क्या?!",
+   "en": "KYAAA?!"
+  },
+  {
+   "who": "amma",
+   "shot": "amma",
+   "sfx": "rim",
+   "hi": "बेटा, घी कम हो तो बाटी नहीं चलती... और रील भी नहीं।",
+   "en": "Beta, ghee kam ho to baati nahi chalti... aur reel bhi nahi."
+  },
+  {
+   "who": "pinky",
+   "shot": "wide",
+   "sfx": "",
+   "hi": "अम्मा जी, कल से आप मेरी रील में। और घी भी आप ही डालेंगी!",
+   "en": "Amma ji, kal se aap meri reel mein. Aur ghee bhi aap hi daalengi!"
+  }
+ ],
+ "endcard": [
+  "The Agarwals",
+  "Subah paise ki seekh, shaam ko masti",
+  "@TheAgarwalsShow"
+ ],
+ "upload": {
+  "title": "Bahu ki reel pe 300 views, Amma ji ki pe 10 lakh 😂 | The Agarwals #Shorts",
+  "description": "Pinky ne perfect dal-baati reel banayi... par viral ho gayi Amma ji! 😂\n\nThe Agarwals: ek Marwari joint family. Roz subah paise ki seekh, shaam ko masti.\nSubscribe karo: @TheAgarwalsShow\n\n#TheAgarwals #FamilyComedy #HindiComedy #Shorts #JointFamily",
+  "tags": [
+   "the agarwals",
+   "agarwal family comedy",
+   "marwari family",
+   "joint family comedy",
+   "hindi animated comedy",
+   "hinglish shorts",
+   "seth ji",
+   "pinky",
+   "amma ji",
+   "reel comedy",
+   "dal baati",
+   "saas bahu comedy"
+  ]
+ }
+}
