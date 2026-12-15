@@ -25,9 +25,11 @@ concurrency:
 jobs:
   short:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-python@v5
         with:
@@ -35,7 +37,7 @@ jobs:
 
       - name: Install
         run: |
-          pip install -q -r requirements.txt
+          pip install -q -r requirements.txt kaggle
           sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-color-emoji > /dev/null
           mkdir -p fonts
           curl -sSfL -o fonts/Poppins-Bold.ttf https://github.com/google/fonts/raw/main/ofl/poppins/Poppins-Bold.ttf
@@ -44,6 +46,9 @@ jobs:
       - name: Build video
         id: build
         env:
+          # Talking clips run on the channel's own Kaggle account (animate/kaggle_run.py); the voice lines are pushed
+          # to the `jobs` branch with this job's token.
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
           FONT_B: ${{ github.workspace }}/fonts/Poppins-Bold.ttf
           FONT_X: ${{ github.workspace }}/fonts/Poppins-Black.ttf
           FONT_EMOJI: /usr/share/fonts/truetype/noto/NotoColorEmoji.ttf
