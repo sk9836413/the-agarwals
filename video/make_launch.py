@@ -190,7 +190,8 @@ def main(path, prep=False):
         else:
             vv = spec["voices"][ln["who"]]
             mp3 = os.path.join(tmp, f"l{i}.mp3"); wav = mp3[:-4] + ".wav"
-            asyncio.run(tts(ln["hi"], vv[0], vv[1], vv[2], mp3)); ff("-i", mp3, "-ac", "1", "-ar", str(SR), wav)
+            if not os.path.exists(wav):  # reuse the --prep voice so the talking clip's lips match the final audio
+                asyncio.run(tts(ln["hi"], vv[0], vv[1], vv[2], mp3)); ff("-i", mp3, "-ac", "1", "-ar", str(SR), wav)
             a = read_wav(wav)
         nz = np.where(np.abs(a) > 0.01)[0]
         if nz.size: a = a[max(nz[0] - 600, 0): nz[-1] + 1500]

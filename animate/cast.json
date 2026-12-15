@@ -1,0 +1,223 @@
+{
+ "seth-ji": {
+  "frame": "animate/frames/seth-ji.png",
+  "box": [
+   186,
+   184,
+   391,
+   420
+  ],
+  "mask": [
+   0.504,
+   0.595,
+   0.316,
+   0.16
+  ],
+  "desc": "a jolly 3D animated cartoon elderly Indian businessman with an orange turban, round glasses and a grey moustache, in a white kurta and rudraksha beads, sitting cross-legged on a white mattress",
+  "prop": "holds the red ledger book"
+ },
+ "golu": {
+  "frame": "animate/frames/golu.png",
+  "box": [
+   198,
+   184,
+   379,
+   383
+  ],
+  "mask": [
+   0.458,
+   0.62,
+   0.275,
+   0.16
+  ],
+  "desc": "a cute chubby 3D animated cartoon Indian boy in a yellow kurta standing in his family's sweet shop",
+  "prop": "holds the same small calculator steadily in one hand"
+ },
+ "munim-ji": {
+  "frame": "animate/frames/munim-ji.png",
+  "box": [
+   189,
+   184,
+   388,
+   420
+  ],
+  "mask": [
+   0.492,
+   0.637,
+   0.28,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon elderly Indian accountant with a black cap, glasses and a grey moustache, in a white kurta, sitting cross-legged",
+  "prop": "holds the red ledger book"
+ },
+ "rajat": {
+  "frame": "animate/frames/rajat.png",
+  "box": [
+   207,
+   184,
+   370,
+   390
+  ],
+  "mask": [
+   0.507,
+   0.621,
+   0.331,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon young Indian man in a navy waistcoat over a cream kurta standing in a shop",
+  "prop": "holds his phone in one hand and the laptop under his arm"
+ },
+ "kamla-devi": {
+  "frame": "animate/frames/kamla-devi.png",
+  "box": [
+   201,
+   184,
+   375,
+   396
+  ],
+  "mask": [
+   0.495,
+   0.59,
+   0.337,
+   0.16
+  ],
+  "desc": "a plump 3D animated cartoon Indian housewife in a red bandhani saree with a gold border and a bunch of keys at her waist, standing in a courtyard",
+  "prop": "keeps one hand on her hip"
+ },
+ "pinky": {
+  "frame": "animate/frames/pinky.png",
+  "box": [
+   208,
+   184,
+   369,
+   372
+  ],
+  "mask": [
+   0.398,
+   0.642,
+   0.25,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon young Indian woman in a pink saree standing in a courtyard",
+  "prop": "holds her phone up for a selfie"
+ },
+ "amma-ji": {
+  "frame": "animate/frames/amma-ji.png",
+  "box": [
+   192,
+   184,
+   384,
+   401
+  ],
+  "mask": [
+   0.506,
+   0.612,
+   0.297,
+   0.16
+  ],
+  "desc": "a sweet 3D animated cartoon Indian grandmother with silver hair, glasses and a white saree, sitting on a charpai",
+  "prop": "holds her prayer beads"
+ },
+ "chinki": {
+  "frame": "animate/frames/chinki.png",
+  "box": [
+   201,
+   184,
+   375,
+   382
+  ],
+  "mask": [
+   0.452,
+   0.641,
+   0.289,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon Indian teenage girl with glasses and a ponytail in a mint salwar suit, standing in a courtyard",
+  "prop": "holds her books against her chest"
+ },
+ "fufa-ji": {
+  "frame": "animate/frames/fufa-ji.png",
+  "box": [
+   199,
+   184,
+   378,
+   402
+  ],
+  "mask": [
+   0.46,
+   0.631,
+   0.26,
+   0.16
+  ],
+  "desc": "a grumpy 3D animated cartoon elderly Indian man with a white turban and a grey moustache, in a brown waistcoat, sitting on a carved chair",
+  "prop": "keeps his arms folded"
+ },
+ "bablu": {
+  "frame": "animate/frames/bablu.png",
+  "box": [
+   204,
+   184,
+   372,
+   401
+  ],
+  "mask": [
+   0.481,
+   0.637,
+   0.299,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon young Indian man in a checked shirt, jeans and a red towel on his shoulder, in a busy market",
+  "prop": "holds the sack on his shoulder"
+ },
+ "chacha-ji": {
+  "frame": "animate/frames/chacha-ji.png",
+  "box": [
+   195,
+   184,
+   382,
+   429
+  ],
+  "mask": [
+   0.489,
+   0.598,
+   0.328,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon Indian uncle with a moustache in a rust waistcoat over a white kurta, standing in a courtyard",
+  "prop": "holds up his phone showing a stock chart"
+ },
+ "mausi-ji": {
+  "frame": "animate/frames/mausi-ji.png",
+  "box": [
+   199,
+   184,
+   377,
+   405
+  ],
+  "mask": [
+   0.518,
+   0.605,
+   0.315,
+   0.16
+  ],
+  "desc": "a 3D animated cartoon Indian aunty in a yellow silk saree sitting on a carved sofa",
+  "prop": "holds a fan of photos in one hand"
+ },
+ "damad-ankit": {
+  "frame": "animate/frames/damad-ankit.png",
+  "box": [
+   211,
+   184,
+   365,
+   383
+  ],
+  "mask": [
+   0.508,
+   0.626,
+   0.312,
+   0.16
+  ],
+  "desc": "a shy 3D animated cartoon young Indian groom in a grey suit with a marigold garland, standing in a carved doorway",
+  "prop": "keeps his hands folded in front"
+ }
+}
