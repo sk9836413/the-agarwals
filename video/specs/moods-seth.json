@@ -1,0 +1,9 @@
+{
+  "edits": [
+    {"id": "seth-shock", "src": "animate/closeups/seth-ji.png", "prompt": "shocked and outraged: eyebrows shot up high, eyes wide open behind the glasses, mouth closed in a tight frown under the moustache, cheeks puffed. No smile."},
+    {"id": "seth-suspicious", "src": "animate/closeups/seth-ji.png", "prompt": "suspicious: one eyebrow raised, eyes narrowed in a squint, lips pressed together, head very slightly tilted. No smile."},
+    {"id": "seth-proud", "src": "animate/closeups/seth-ji.png", "prompt": "smug and proud: chin up, eyes half closed with satisfaction, a small closed-mouth smirk."},
+    {"id": "seth-sad", "src": "animate/closeups/seth-ji.png", "prompt": "defeated and sad: eyebrows slanted up in the middle, eyes droopy, mouth closed and turned down. No smile."},
+    {"id": "golu-guilty", "src": "animate/closeups/golu.png", "prompt": "innocent and a little guilty: big round eyes looking up, eyebrows raised in the middle, a small sheepish closed-mouth smile."}
+  ]
+}

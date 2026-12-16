@@ -1,0 +1,32 @@
+name: Image edit (Gemini)
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Path of the edits spec JSON in this repo"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  edit:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Edit images
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SPEC: ${{ inputs.spec }}
+        run: python scripts/gemini_image_edit.py "$SPEC" res
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: images
+          path: res/
+          if-no-files-found: ignore
