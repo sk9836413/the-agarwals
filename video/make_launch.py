@@ -136,6 +136,71 @@ def main(path, prep=False):
                 print("emoji skipped", e)
         return im
 
+    def obase():
+        """Transparent overlay with dark bands at top and bottom and the show title."""
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        shade = Image.new("L", (1, H)); px = shade.load()
+        for yy in range(H):
+            px[0, yy] = int(150 * max(0, 1 - yy / 330) + 190 * max(0, (yy - 1250) / (H - 1250)))
+        im.paste(Image.new("RGBA", (W, H), (0, 0, 0, 255)), (0, 0), shade.resize((W, H)))
+        t2 = title.resize((title.width * 3 // 4, title.height * 3 // 4), Image.LANCZOS)
+        im.alpha_composite(t2, ((W - t2.width) // 2, 40))
+        b2 = badge.resize((badge.width * 3 // 4, badge.height * 3 // 4), Image.LANCZOS)
+        im.alpha_composite(b2, ((W - b2.width) // 2, 40 + t2.height - 14))
+        return im
+
+    def sticker(im):
+        try:
+            ef = ImageFont.truetype(FONT_EMOJI, 109)
+            st = Image.new("RGBA", (400, 160), (0, 0, 0, 0))
+            ImageDraw.Draw(st).text((10, 10), "\U0001F602\U0001F602", font=ef, embedded_color=True)
+            st = st.rotate(-12, expand=True, resample=Image.BICUBIC)
+            im.alpha_composite(st, (W - st.width - 10, 260))
+        except Exception as e:
+            print("emoji skipped", e)
+
+    def gframe(line):
+        """Overlay for a moving group grid or a moving card (who/caption at the bottom, card text in the middle)."""
+        im = obase()
+        shot = line["shot"]
+        if shot.startswith("card:"):
+            a, b = shot[5:].split("|")
+            # the caption below already says the line, so the card keeps only the name and the joke
+            ImageDraw.Draw(im).rounded_rectangle([140, 1000, W - 140, 1250], 40, fill=(25, 8, 8, 170), outline=gold, width=6)
+            y = 1020
+            for t_ in (text_block([a], FONT_X, 96, (255, 205, 70, 255), stroke=6),
+                       text_block(["(jald aayenge... shaayad)"], FONT_B, 48, (255, 190, 190, 255), stroke=3)):
+                im.alpha_composite(t_, (0, y)); y += t_.height + 20
+        y = 1330
+        if line["who"] in spec["cast"]:
+            tag = text_block([spec["cast"][line["who"]]["name"]], FONT_X, 54, (255, 214, 90, 255), stroke=4, box=(120, 20, 20, 240))
+            im.alpha_composite(tag, (0, y)); y += tag.height - 10
+        cap = text_block([line["en"]], FONT_X if line["who"] == "all" else FONT_B, 96 if line["who"] == "all" else 60,
+                         (255, 205, 70, 255) if line["who"] == "all" else (255, 255, 255, 255), stroke=6, box=(0, 0, 0, 165))
+        im.alpha_composite(cap, (0, min(y + 10, H - cap.height - 40)))
+        if line.get("sfx") in ("rim", "crash"):
+            sticker(im)
+        return im
+
+    def mframe_clip(m):
+        im = obase(); y = 1380
+        tag = text_block([m["name"]], FONT_X, 64, (255, 214, 90, 255), stroke=4, box=(120, 20, 20, 240))
+        im.alpha_composite(tag, (0, y)); y += tag.height
+        r = text_block([m["tag"]], FONT_B, 52, (255, 255, 255, 255), stroke=5); im.alpha_composite(r, (0, y))
+        return im
+
+    def grid(paths, out):
+        """3x3 grid of moving clips, each cover-cropped to a 9:16 tile."""
+        tw, th = W // 3, H // 3; args, fl = [], []
+        for k, p_ in enumerate(paths):
+            args += ["-i", os.path.join(ROOT, p_)]
+            fl.append(f"[{k}:v]scale={tw}:{th}:force_original_aspect_ratio=increase,crop={tw}:{th},fps={FPS},setpts=PTS-STARTPTS[g{k}]")
+        lay = "|".join(f"{(k % 3) * tw}_{(k // 3) * th}" for k in range(len(paths)))
+        ff(*args, "-filter_complex", ";".join(fl) + ";" + "".join(f"[g{k}]" for k in range(len(paths)))
+           + f"xstack=inputs={len(paths)}:layout={lay}:fill=black,format=yuv420p", "-t", "5", "-an",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", out)
+        return out
+
     def tframe(line, first_seen):
         """Overlay (transparent) for a full-screen talking clip: show title, name tag, caption, sticker."""
         im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -207,13 +272,20 @@ def main(path, prep=False):
             tv = os.path.join(talk_dir, f"l{i}.mp4")
             if os.path.exists(tv):
                 clip.update(talk=tv, frame=tframe(ln, first))
+        if not prep and ln.get("grid"):
+            clip.update(talk=grid(ln["grid"], os.path.join(tmp, f"grid{i}.mp4")), frame=gframe(ln))
+        elif not prep and ln.get("clip") and os.path.exists(os.path.join(ROOT, ln["clip"])):
+            clip.update(talk=os.path.join(ROOT, ln["clip"]), frame=gframe(ln))
         clips.append(clip)
         voice_track.append((t + 0.0, a, ln["sfx"]))
         t += dur
         for m in ln.get("montage", []):
-            clips.append({"start": t, "dur": MONT, "frame": mframe(m), "line": {"shot": m["img"], "en": m["name"], "sfx": ""}})
+            mc = {"start": t, "dur": m.get("dur", MONT), "frame": mframe(m), "line": {"shot": m["img"], "en": m["name"], "sfx": ""}}
+            if not prep and m.get("clip") and os.path.exists(os.path.join(ROOT, m["clip"])):
+                mc.update(talk=os.path.join(ROOT, m["clip"]), frame=mframe_clip(m))
+            clips.append(mc)
             voice_track.append((t, np.zeros(1), "pop"))
-            t += MONT
+            t += mc["dur"]
     if prep:
         json.dump({"slug": spec["slug"], "jobs": talk_jobs}, open(os.path.join(out_dir, "talk_jobs.json"), "w", encoding="utf-8"), indent=1)
         print("prep:", len(talk_jobs), "talking lines ->", os.path.join(out_dir, "talk_jobs.json")); return

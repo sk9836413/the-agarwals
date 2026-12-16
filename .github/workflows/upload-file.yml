@@ -1,0 +1,65 @@
+name: Upload a ready video
+
+# Uploads a video that was built and checked elsewhere (e.g. locally with the GPU talking clips) to YouTube.
+# The mp4 sits on the `jobs` branch; the title, description and tags come from video/specs/<name>.json ("upload").
+on:
+  workflow_dispatch:
+    inputs:
+      name:
+        description: "Spec name from video/specs (also written to posted.txt)"
+        required: true
+      file:
+        description: "Path of the mp4 on the jobs branch"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: short
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Get the video and its metadata
+        env:
+          NAME: ${{ github.event.inputs.name }}
+          FILE: ${{ github.event.inputs.file }}
+        run: |
+          if grep -qx "$NAME" posted.txt; then echo "::error::$NAME is already in posted.txt"; exit 1; fi
+          git fetch -q --depth 1 origin jobs
+          git show "origin/jobs:$FILE" > video.mp4
+          ls -la video.mp4
+          python3 - <<'EOF'
+          import json, os
+          spec = json.load(open(f"video/specs/{os.environ['NAME']}.json", encoding="utf-8"))
+          meta = dict(spec["upload"], privacy="public")
+          json.dump(meta, open("meta.json", "w", encoding="utf-8"), ensure_ascii=False)
+          print(meta["title"])
+          EOF
+
+      - name: Upload to YouTube
+        id: yt
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/yt_upload.py video.mp4 meta.json
+
+      - name: Mark as posted
+        if: steps.yt.outputs.video_id != ''
+        env:
+          NAME: ${{ github.event.inputs.name }}
+        run: |
+          echo "$NAME" >> posted.txt
+          echo "$(date -u +%F) $NAME ${{ steps.yt.outputs.video_id }}" >> uploads.log
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add posted.txt uploads.log
+          git commit -m "Posted $NAME"
+          git pull --rebase -q && git push -q

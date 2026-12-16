@@ -107,7 +107,7 @@
  "lines": [
   {
    "who": "seth",
-   "shot": "wide",
+   "shot": "seth",
    "sfx": "",
    "hi": "राम राम सा! आज बहुत बड़ा दिन है। आज हमारे परिवार का चैनल लॉन्च हो रहा है!",
    "en": "Ram Ram sa! Aaj bahut bada din hai. Aaj hamare parivaar ka channel launch ho raha hai!"
@@ -205,7 +205,7 @@
   },
   {
    "who": "seth",
-   "shot": "wide",
+   "shot": "seth",
    "sfx": "roll",
    "hi": "तो दोस्तों, ये है...",
    "en": "To doston, ye hai..."
@@ -215,74 +215,46 @@
    "shot": "wide",
    "sfx": "crash",
    "hi": "द अग्रवाल्स!",
-   "en": "THE AGARWALS!"
+   "en": "THE AGARWALS!",
+   "grid": [
+    "animate/library-ani/lib-seth-laugh.mp4",
+    "animate/library-ani/lib-kamla-launch.mp4",
+    "animate/library-ani/lib-amma-launch.mp4",
+    "animate/library-ani/lib-pinky-launch.mp4",
+    "animate/library-ani/lib-golu-laugh.mp4",
+    "animate/library-ani/lib-rajat-launch.mp4",
+    "animate/library-ani/lib-bablu-launch.mp4",
+    "animate/library/chinki-v2.mp4",
+    "animate/library/munim-ji-v2.mp4"
+   ]
   },
   {
    "who": "seth",
-   "shot": "wide",
+   "shot": "seth",
    "sfx": "",
    "hi": "और शादी-ब्याह में आएँगे हमारे रिश्तेदार भी!",
    "en": "Aur shaadi-byaah mein aayenge hamare rishtedaar bhi!",
    "montage": [
     {
-     "img": "cast/meenu-didi.jpg",
-     "name": "Meenu Didi",
-     "tag": "Bengaluru wali beti"
-    },
-    {
      "img": "cast/damad-ankit.jpg",
      "name": "Damad ji",
-     "tag": "Sabse izzatdaar mehmaan"
-    },
-    {
-     "img": "cast/bua-ji.jpg",
-     "name": "Bua ji",
-     "tag": "Gift ki list taiyaar"
+     "tag": "Sabse izzatdaar mehmaan",
+     "clip": "animate/library/damad-ankit-v1.mp4",
+     "dur": 1.2
     },
     {
      "img": "cast/chacha-ji.jpg",
      "name": "Chacha ji",
-     "tag": "Share market expert"
-    },
-    {
-     "img": "cast/chachi-ji.jpg",
-     "name": "Chachi ji",
-     "tag": "Rasoi ki maalkin"
-    },
-    {
-     "img": "cast/mausa-ji.jpg",
-     "name": "Mausa ji",
-     "tag": "Kolkata se, rasgulle ke saath"
+     "tag": "Share market expert",
+     "clip": "animate/library/chacha-ji-v1.mp4",
+     "dur": 1.2
     },
     {
      "img": "cast/mausi-ji.jpg",
      "name": "Mausi ji",
-     "tag": "Rishte karwane wali"
-    },
-    {
-     "img": "cast/mama-ji.jpg",
-     "name": "Mama ji",
-     "tag": "Sabse bada gift"
-    },
-    {
-     "img": "cast/mami-ji.jpg",
-     "name": "Mami ji",
-     "tag": "Sone ka bhaav live"
-    },
-    {
-     "img": "cast/bunty.jpg",
-     "name": "Bunty",
-     "tag": "Gym aur bike"
-    },
-    {
-     "img": "cast/sweety.jpg",
-     "name": "Sweety",
-     "tag": "Abroad wali cousin"
-    },
-    {
-     "img": "cast/chintu.jpg",
-     "name": "Chintu",
-     "tag": "Chhota shaitan"
+     "tag": "Rishte karwane wali",
+     "clip": "animate/library/mausi-ji-v1.mp4",
+     "dur": 1.2
     }
    ]
   },
@@ -299,11 +271,12 @@
    "sfx": "rim",
    "hi": "नाराज़ हैं। उन्हें लॉन्च का कार्ड देर से मिला!",
    "en": "Naraz hain. Unhe launch ka card der se mila!",
-   "img": "cast/fufa-ji.jpg"
+   "img": "cast/fufa-ji.jpg",
+   "clip": "animate/library-ani/lib-fufa-launch.mp4"
   },
   {
    "who": "seth",
-   "shot": "wide",
+   "shot": "seth",
    "sfx": "",
    "hi": "रोज़ सुबह पैसे की सीख, और शाम को मस्ती। सब्सक्राइब करो, हिसाब पक्का रखो!",
    "en": "Roz subah paise ki seekh, aur shaam ko masti. Subscribe karo, hisaab pakka rakho!"
