@@ -1,0 +1,30 @@
+name: TTS lines (Gemini)
+
+on:
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Path of the lines spec JSON in this repo"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  tts:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Render lines
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SPEC: ${{ inputs.spec }}
+        run: python scripts/tts_lines.py "$SPEC" res
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lines
+          path: res/

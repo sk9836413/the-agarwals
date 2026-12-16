@@ -1,0 +1,8 @@
+{
+  "style": "A line from a warm, funny Hindi family sitcom. Natural, expressive, real comic timing, not a news reader. Speak only the quoted Hindi line, nothing else.",
+  "voices": {"Seth ji": "Gacrux", "Golu": "Achird"},
+  "lines": [
+    {"id": "seth", "who": "Seth ji", "direction": "A jolly, loud 60-year-old Marwari sweet-shop owner, shocked and outraged, then suspicious.", "text": "एक रुपया?! इतने शोर-शराबे के लिए?! ...किसने भेजा?"},
+    {"id": "golu", "who": "Golu", "direction": "An innocent, excited 10-year-old boy, sweetly confessing.", "text": "मैंने, दादाजी! टेस्ट किया था।"}
+  ]
+}
