@@ -1,0 +1,22 @@
+name: Stats now
+
+# Read-only numbers for the channel (counts only; this repo is public): channel totals, latest uploads, and per-day
+# analytics when the token allows it. Changes nothing, posts nothing. Code: scripts/stats_now.py
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Stats
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/stats_now.py
