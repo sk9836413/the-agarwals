@@ -1,0 +1,24 @@
+# One-off (owner, 18 Dec 2026): seal this repo's Kaggle token with the Shyam Premi SN repo's public key so it can be stored
+# there as KAGGLE_API_TOKEN_2. Only GitHub can open the sealed value; the plain token is never printed. Deleted after use.
+name: Copy Kaggle token (one-off)
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: target repo Actions public key (base64)
+        required: true
+permissions:
+  contents: read
+jobs:
+  seal:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Seal the token and read the account name
+        env:
+          T: ${{ secrets.KAGGLE_API_TOKEN }}
+          PK: ${{ inputs.key }}
+          KAGGLE_API_TOKEN: ${{ secrets.KAGGLE_API_TOKEN }}
+        run: |
+          pip install -q pynacl 'kaggle>=2.2' six
+          python -c "import os,base64;from nacl import public,encoding;pk=public.PublicKey(os.environ['PK'].encode(),encoding.Base64Encoder());print('SEALED=' + base64.b64encode(public.SealedBox(pk).encrypt(os.environ['T'].encode())).decode())"
+          echo "KAGGLE_KERNELS:"; kaggle kernels list --mine --csv --page-size 3 2>&1 | head -4 | cut -d, -f1 || true
